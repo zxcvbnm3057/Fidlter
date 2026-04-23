@@ -9,7 +9,7 @@
 		"dockerfile": "../Dockerfile.dev"
 	},
 	"features": {
-		"ghcr.io/devcontainers/features/conda:1": {
+		"ghcr.io/devcontainers/features/conda:2": {
 			"addCondaForge": true,
 			"version": "latest"
 		},
